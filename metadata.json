@@ -1,0 +1,6 @@
+{
+  "name": "CipherGuard Lab — Cybersecurity Awareness & Phishing Simulation",
+  "description": "Beginner-friendly 4-week cybersecurity awareness lab featuring interactive lessons, phishing email/SMS simulations, scenario quizzes, a password-strength and salted-hashing workbench, input validation demos, and an awareness score report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
